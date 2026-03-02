@@ -1,0 +1,40 @@
+[project]
+name = "vibe-secretary"
+version = "0.1.0"
+description = "基于 Khoj 的本地原生 AI 秘书 - Vibe Secretary"
+authors = [
+    { name = "forestsheep", email = "your.email@example.com" }
+]
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "httpx>=0.27.0",
+    "pydantic-settings>=2.4.0",
+    "python-dotenv>=1.0.1",
+    "khoj>=0.24.0",
+    "streamlit>=1.54.0",
+]
+requires-python = ">=3.12"
+readme = "README.md"
+license = { text = "MIT" }
+
+[tool.ruff]
+# Ruff 官方推荐的 Lint/Format 配置
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "B", "C4"]
+ignore = []
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+line-ending = "auto"
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8.3.0",
+    "ruff>=0.6.0",
+]
